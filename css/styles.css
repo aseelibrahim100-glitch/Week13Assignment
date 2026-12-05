@@ -1,0 +1,49 @@
+/*Page*/
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    color: #222222;
+    background-color: #ffffff;
+}
+
+/*Header and navigation*/
+header {
+    background-color: #1e6b2e;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/*Main content*/
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #1e6b2e;
+}
+
+h2 {
+    color: #1e6b2e;
+}
+
+/*Footer*/
+footer {
+    background-color: #1e6b2e;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+}
