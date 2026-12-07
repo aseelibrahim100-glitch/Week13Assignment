@@ -2,6 +2,7 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
+    font-size: 1rem;
     line-height: 1.5;
     color: #222222;
     background-color: #ffffff;
@@ -15,13 +16,31 @@ header {
     padding: 20px;
 }
 
+header h1 {
+    color: #ffffff;
+    margin: 0;
+}
+
+header p {
+    margin: 5px 0 15px;
+}
+
 nav a {
     color: #ffffff;
     margin: 0 10px;
     text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 5px;
 }
 
-nav a:hover {
+nav a.active {
+    background-color: #0f3d18;
+}
+
+nav a:hover,
+nav a:focus {
     text-decoration: underline;
 }
 
@@ -32,12 +51,43 @@ main {
     padding: 20px;
 }
 
-h1 {
-    color: #1e6b2e;
+section {
+    margin-bottom: 30px;
 }
 
 h2 {
     color: #1e6b2e;
+}
+
+h3 {
+    color: #1e6b2e;
+    margin-bottom: 5px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+main a {
+    color: #1e6b2e;
+}
+
+/*Images*/
+figure {
+    margin: 20px 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    color: #555555;
+    margin-top: 5px;
 }
 
 /*Footer*/
@@ -46,4 +96,27 @@ footer {
     color: #ffffff;
     text-align: center;
     padding: 15px;
+}
+
+footer a {
+    color: #ffffff;
+}
+
+/*Tablet*/
+@media (max-width: 768px) {
+    main {
+        padding: 15px;
+    }
+}
+
+/*Mobile phone*/
+@media (max-width: 480px) {
+    nav a {
+        display: block;
+        margin: 8px 0;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
 }
